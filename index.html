@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0f766e">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<title>Benchmark Operation</title>
+<style>
+  html,body{margin:0;height:100%;background:#f1f5f9;font-family:system-ui,Arial,sans-serif}
+  iframe{position:fixed;inset:0;width:100%;height:100%;border:0}
+  #m{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;color:#64748b;font-size:14px;z-index:-1}
+</style>
+</head>
+<body>
+<div id="m">Membuka Benchmark Operation...</div>
+<iframe id="f" title="Benchmark Operation" allow="clipboard-write"></iframe>
+<script>
+  // GANTI dengan URL web app Anda (Deploy > Manage deployments > Web app URL, berakhiran /exec)
+  var URL_APLIKASI = "https://script.google.com/macros/s/AKfycbx__uQLlS6fOheUuPKudKP0ET47DdPRvUHbH04m9wZqOtUGq-ETWOXmvO87KHMbFn5q/exec";
+  document.getElementById('f').src = URL_APLIKASI;
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(function(){});
+</script>
+</body>
+</html>
+
